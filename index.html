@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>octocat / my-first-project</title>
+  <style>
+    /* Basic reset and font */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      background-color: #0d1117;
+      color: #c9d1d9;
+    }
+
+    a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Top navigation bar */
+    .navbar {
+      background-color: #161b22;
+      border-bottom: 1px solid #30363d;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .navbar-brand {
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .navbar a {
+      color: #c9d1d9;
+      font-size: 14px;
+    }
+
+    /* Main container */
+    .container {
+      max-width: 1000px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+
+    /* Repo title */
+    .repo-title {
+      font-size: 20px;
+      margin-bottom: 16px;
+    }
+
+    .repo-title span {
+      color: #58a6ff;
+    }
+
+    /* Action buttons row */
+    .actions {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 6px 14px;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      background-color: #21262d;
+      color: #c9d1d9;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .btn:hover {
+      background-color: #30363d;
+    }
+
+    /* File list box */
+    .file-box {
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+
+    .file-box-header {
+      background-color: #161b22;
+      padding: 10px 16px;
+      border-bottom: 1px solid #30363d;
+      font-size: 13px;
+      color: #8b949e;
+    }
+
+    .file-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 16px;
+      border-bottom: 1px solid #21262d;
+    }
+
+    .file-row:last-child {
+      border-bottom: none;
+    }
+
+    .file-row:hover {
+      background-color: #161b22;
+    }
+
+    .file-name {
+      width: 180px;
+    }
+
+    .file-desc {
+      color: #8b949e;
+      flex: 1;
+    }
+
+    .file-date {
+      color: #8b949e;
+      font-size: 12px;
+    }
+
+    /* README box */
+    .readme-box {
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .readme-header {
+      background-color: #161b22;
+      padding: 10px 16px;
+      border-bottom: 1px solid #30363d;
+      font-size: 13px;
+    }
+
+    .readme-body {
+      padding: 20px 24px;
+      line-height: 1.7;
+    }
+
+    .readme-body h1 {
+      font-size: 22px;
+      color: #f0f6fc;
+      margin-bottom: 10px;
+    }
+
+    .readme-body h2 {
+      font-size: 17px;
+      color: #f0f6fc;
+      border-bottom: 1px solid #30363d;
+      padding-bottom: 6px;
+      margin-top: 20px;
+    }
+
+    .readme-body p {
+      color: #c9d1d9;
+    }
+
+    .readme-body code {
+      background-color: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 4px;
+      padding: 2px 6px;
+      font-size: 13px;
+      color: #79c0ff;
+    }
+
+    .readme-body pre {
+      background-color: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 16px;
+      overflow-x: auto;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .readme-body ul {
+      padding-left: 20px;
+    }
+
+    .readme-body li {
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <div class="navbar-brand">GitHub</div>
+    <a href="#">Explore</a>
+    <a href="#">Sign in</a>
+    <a href="#">Sign up</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container">
+
+    <!-- Repo Title -->
+    <div class="repo-title">
+      📁 <a href="#">octocat</a> / <span>my-first-project</span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="actions">
+      <button class="btn" id="star-btn">⭐ Star (12)</button>
+      <button class="btn">⑂ Fork (3)</button>
+      <button class="btn">👁 Watch (5)</button>
+    </div>
+
+    <!-- File List -->
+    <div class="file-box">
+      <div class="file-box-header">
+        Latest commit: "add README and project files" — 2 days ago
+      </div>
+
+      <div class="file-row">
+        <span>📁</span>
+        <a class="file-name" href="#">src</a>
+        <span class="file-desc">main source code folder</span>
+        <span class="file-date">2 days ago</span>
+      </div>
+
+      <div class="file-row">
+        <span>📄</span>
+        <a class="file-name" href="#">index.html</a>
+        <span class="file-desc">homepage of the project</span>
+        <span class="file-date">2 days ago</span>
+      </div>
+
+      <div class="file-row">
+        <span>📄</span>
+        <a class="file-name" href="#">style.css</a>
+        <span class="file-desc">styles and theme</span>
+        <span class="file-date">yesterday</span>
+      </div>
+
+      <div class="file-row">
+        <span>📄</span>
+        <a class="file-name" href="#">script.js</a>
+        <span class="file-desc">main JavaScript logic</span>
+        <span class="file-date">yesterday</span>
+      </div>
+
+      <div class="file-row">
+        <span>📄</span>
+        <a class="file-name" href="#">README.md</a>
+        <span class="file-desc">project description</span>
+        <span class="file-date">today</span>
+      </div>
+    </div>
+
+    <!-- README Section -->
+    <div class="readme-box">
+      <div class="readme-header">📖 README.md</div>
+      <div class="readme-body">
+
+        <h1>my-first-project</h1>
+        <p>This is my first GitHub project! It's a simple website built with HTML, CSS, and JavaScript.</p>
+
+        <h2>What it does</h2>
+        <ul>
+          <li>Displays a homepage with a welcome message</li>
+          <li>Has a button that changes the background color</li>
+          <li>Looks good on mobile too</li>
+        </ul>
+
+        <h2>How to run it</h2>
+        <pre><code># 1. Download or clone the project
+git clone https://github.com/octocat/my-first-project.git
+
+# 2. Open the folder
+cd my-first-project
+
+# 3. Open index.html in your browser
+open index.html</code></pre>
+
+        <h2>Technologies used</h2>
+        <p><code>HTML</code> &nbsp; <code>CSS</code> &nbsp; <code>JavaScript</code></p>
+
+        <h2>License</h2>
+        <p>This project is open source and free to use.</p>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Simple star button interaction -->
+  <script>
+    const starBtn = document.getElementById('star-btn');
+    let starred = false;
+    starBtn.addEventListener('click', () => {
+      starred = !starred;
+      starBtn.textContent = starred ? '⭐ Starred (13)' : '⭐ Star (12)';
+    });
+  </script>
+
+</body>
+</html>
