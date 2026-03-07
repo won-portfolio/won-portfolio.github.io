@@ -150,9 +150,9 @@
       color: #c9d1d9;
     }
 
-    /* Work Samples styles */
+    /* Shared section styles */
     .section {
-      margin-top: 32px;
+      margin-top: 40px;
     }
 
     .section h2 {
@@ -166,8 +166,8 @@
     .section h3 {
       font-size: 17px;
       color: #58a6ff;
-      margin-top: 32px;
-      margin-bottom: 12px;
+      margin-top: 28px;
+      margin-bottom: 10px;
     }
 
     .section h4 {
@@ -214,6 +214,51 @@
       border: none;
       border-top: 1px solid #30363d;
       margin: 36px 0;
+    }
+
+    /* Resume-specific styles */
+    .job-title {
+      color: #f0f6fc;
+      font-weight: bold;
+    }
+
+    .job-company {
+      color: #c9d1d9;
+    }
+
+    .job-date {
+      color: #8b949e;
+      font-size: 13px;
+    }
+
+    .skills-list {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .skills-list li {
+      background-color: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 99px;
+      padding: 4px 12px;
+      font-size: 13px;
+      color: #58a6ff;
+      margin-bottom: 0;
+    }
+
+    .summary-box {
+      background-color: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      color: #c9d1d9;
+      line-height: 1.8;
+      font-size: 14px;
     }
   </style>
 </head>
@@ -294,14 +339,157 @@
     </div>
 
     <!-- ============================== -->
+    <!--         RESUME SECTION         -->
+    <!-- ============================== -->
+    <section id="resume" class="section">
+      <h2>Resume</h2>
+
+      <!-- Contact Info -->
+      <p>
+        <strong>Wonda F. Lee</strong><br>
+        Aspiring Penetration Tester &bull; Cybersecurity Professional<br>
+        wondafeilee@gmail.com &bull;
+        <a href="https://linkedin.com/in/wonda-l33">LinkedIn</a> &bull;
+        <a href="https://won-portfolio.github.io">Portfolio</a>
+      </p>
+
+      <!-- Professional Summary -->
+      <h3>Professional Summary</h3>
+      <div class="summary-box">
+        Security-focused professional with 11+ years of experience in risk analysis, vulnerability assessment,
+        fraud detection, and security compliance, transitioning into penetration testing. Currently a full-time
+        student pursuing an Associate Degree in Computer Science with focus on Networking and Security
+        (graduating May 2026). Certified Cyber Risk Specialist with hands-on experience in vulnerability
+        management, forensic investigation, and regulatory compliance frameworks (AML/BSA). Actively
+        developing offensive security skills through TestOut Ethical Hacker Pro certification and hands-on lab work.
+      </div>
+
+      <!-- Education -->
+      <h3>Education</h3>
+      <p>
+        <span class="job-title">Associate Degree in Computer Science — Networking and Security</span><br>
+        <span class="job-company">Northern Essex Community College, Lawrence, MA</span><br>
+        <span class="job-date">Expected Graduation: May 2026</span><br>
+        <br>
+        <strong>Relevant Coursework:</strong> Cybersecurity Fundamentals, Networking Fundamentals,
+        Network Administration, System Administration, Firewall Configuration, VPN Setup,
+        Cloud Security, Ethical Hacking Principles, Web Security
+      </p>
+
+      <!-- Certifications -->
+      <h3>Certifications &amp; Credentials</h3>
+      <ul>
+        <li>TestOut Ethical Hacker Pro — In Progress</li>
+        <li>Certified Cyber Risk Specialist (CCRS) — 2022</li>
+        <li>Certified Anti-Money Laundering Specialist (CAMS) — 2022</li>
+      </ul>
+
+      <!-- Technical Skills -->
+      <h3>Technical Skills</h3>
+      <p><strong>Networking &amp; Infrastructure</strong></p>
+      <ul class="skills-list">
+        <li>IP addressing &amp; subnetting</li>
+        <li>DNS, DHCP, TCP/IP</li>
+        <li>Firewall configuration</li>
+        <li>VPN (IPSec, SSL VPN)</li>
+        <li>Network mapping &amp; topology</li>
+      </ul>
+      <p><strong>Security &amp; Cloud</strong></p>
+      <ul class="skills-list">
+        <li>Vulnerability scanning</li>
+        <li>AWS (IAM, S3, EC2, CloudWatch)</li>
+        <li>Azure (VMs, Blob Storage)</li>
+        <li>Bash/Shell scripting</li>
+        <li>Compliance (AML, BSA)</li>
+      </ul>
+      <p><strong>Tools &amp; Platforms</strong></p>
+      <ul class="skills-list">
+        <li>Nmap</li>
+        <li>Wireshark</li>
+        <li>Burp Suite (learning)</li>
+        <li>Guardian Analytics</li>
+        <li>Actimize</li>
+        <li>Windows &amp; Linux</li>
+      </ul>
+
+      <!-- Experience -->
+      <h3>Professional Experience</h3>
+
+      <p>
+        <span class="job-title">Sr. Payments Fraud Analyst, Special Services / Corp Security</span><br>
+        <span class="job-company">First Republic Bank, San Francisco, CA</span><br>
+        <span class="job-date">May 2022 — 2024</span>
+      </p>
+      <ul>
+        <li>Performed threat analysis on payment transactions through data pattern recognition and anomaly detection — skills directly applicable to vulnerability identification and penetration testing</li>
+        <li>Analyzed wire transfer data using internal security tools (Guardian Analytics, Actimize) to detect fraudulent behavior and suspicious activity; evaluated KYC data and login patterns for risk assessment</li>
+        <li>Ensured compliance with federal regulations (AML/BSA) and bank security policies — foundational knowledge for understanding security control frameworks and regulatory testing requirements</li>
+      </ul>
+
+      <p>
+        <span class="job-title">Senior Operations Specialist, Business Strategy &amp; Solutions</span><br>
+        <span class="job-company">First Republic Bank, San Francisco, CA</span><br>
+        <span class="job-date">Mar 2017 — Feb 2020</span>
+      </p>
+      <ul>
+        <li>Conducted office audits to ensure regulatory compliance and identify operational risks — similar methodology to security assessments and penetration testing engagements</li>
+        <li>Performed QA/QC reviews to identify process weaknesses and security gaps; recommended remediation and implemented improvements</li>
+        <li>Trained staff on security policies, procedures, and regulatory requirements; documented findings and presented technical information to both technical and non-technical audiences</li>
+      </ul>
+
+      <p>
+        <span class="job-title">Assistant Manager / Regional Operations Specialist, Preferred Banking</span><br>
+        <span class="job-company">First Republic Bank, San Francisco, CA</span><br>
+        <span class="job-date">Jan 2013 — Mar 2017</span>
+      </p>
+      <ul>
+        <li>Managed audit reviews for compliance with policies, procedures, and regulatory requirements; evaluated control effectiveness and identified vulnerabilities</li>
+        <li>Designed and implemented programs to assess risk and mitigate threats to assets and operations</li>
+      </ul>
+
+      <!-- Projects -->
+      <h3>Projects &amp; Continuous Learning</h3>
+
+      <p>
+        <span class="job-title">TestOut Ethical Hacker Pro Certification</span><br>
+        <span class="job-date">In Progress</span>
+      </p>
+      <ul>
+        <li>Active enrollment building practical skills in network scanning, vulnerability assessment, exploitation techniques, and ethical hacking methodologies</li>
+      </ul>
+
+      <p>
+        <span class="job-title">Home Lab Security Environment</span>
+      </p>
+      <ul>
+        <li>Building and configuring an isolated lab for hands-on practice with Nmap, Wireshark, network scanning, and vulnerability assessment techniques</li>
+      </ul>
+
+      <p>
+        <span class="job-title">Penetration Testing Practice Labs</span>
+      </p>
+      <ul>
+        <li>Hands-on labs using Burp Suite, Nmap, and Wireshark to develop offensive security skills and understand attack vectors</li>
+      </ul>
+
+      <p>
+        <span class="job-title">Personal Portfolio Website</span><br>
+        <span class="job-date">CIS-199, Spring 2026</span>
+      </p>
+      <ul>
+        <li>Designed and built a professional portfolio website using HTML and CSS, published via GitHub Pages</li>
+        <li>Organized content into clear sections for work samples, resume, and cover letter</li>
+      </ul>
+
+    </section>
+
+    <!-- ============================== -->
     <!--        WORK SAMPLES            -->
     <!-- ============================== -->
     <section id="work-samples" class="section">
       <h2>Work Samples</h2>
 
-      <!-- ============================== -->
-      <!--  SAMPLE 1: Wind Energy Essay   -->
-      <!-- ============================== -->
+      <!-- SAMPLE 1: Wind Energy Essay -->
       <h3>Wind Energy and Offshore Development</h3>
       <div class="highlight-box">
         <strong>Context:</strong> Research essay on renewable energy and offshore wind development.
@@ -338,9 +526,7 @@
 
       <hr class="sample-divider" />
 
-      <!-- ============================== -->
-      <!--  SAMPLE 2: Cybersecurity Essay -->
-      <!-- ============================== -->
+      <!-- SAMPLE 2: Cybersecurity Essay -->
       <h3>Ethical Hacking and Penetration Testing</h3>
       <div class="highlight-box">
         <strong>Context:</strong> Essay on cybersecurity and ethical hacking.
@@ -363,7 +549,7 @@
 
       <p>Penetration testing has also emerged as a legitimate and growing career path. Professionals typically develop expertise through roles in network administration, systems engineering, or security analysis before specializing in offensive security. Industry certifications validate this expertise: the Certified Ethical Hacker (CEH), Offensive Security Certified Professional (OSCP), and GIAC Penetration Tester (GPEN) are widely recognized credentials that employers actively seek. As organizations recognize penetration testing as essential risk management, job opportunities in this field continue expanding.</p>
 
-      <p>The importance of penetration testing will only increase as organizations become more reliant on cloud computing, mobile applications, and interconnected systems. Future penetration testing will likely emphasize red-team exercises — comprehensive adversary simulations that test not only technical defenses but also organizational incident response capabilities and decision-making under pressure. Yet automation will not replace human expertise. While tools will continue improving in efficiency, the creativity, intuition, and analytical reasoning that skilled penetration testers bring will remain essential. The ongoing competition between attackers and defenders ensures that penetration testing will remain dynamic — a field where professionals must constantly learn, adapt, and innovate.</p>
+      <p>The importance of penetration testing will only increase as organizations become more reliant on cloud computing, mobile applications, and interconnected systems. Future penetration testing will likely emphasize red-team exercises — comprehensive adversary simulations that test not only technical defenses but also organizational incident response capabilities and decision-making under pressure. Yet automation will not replace human expertise. While tools will continue improving in efficiency, the creativity, intuition, and analytical reasoning that skilled penetration testers bring will remain essential.</p>
 
       <p>Penetration testing occupies a critical role in protecting modern digital infrastructure. By ethically simulating cyberattacks, penetration testers provide organizations with the intelligence needed to strengthen defenses before real attackers strike. My own career trajectory — from investigating fraud in financial systems to recognizing the importance of understanding adversarial thinking — reveals why this work matters: security is fundamentally about anticipating threats by thinking like those who would exploit your weaknesses. As cyber threats continue to evolve in sophistication and scale, penetration testers will remain essential defenders, helping organizations understand their vulnerabilities, protect their systems, and maintain the trust that digital ecosystems depend upon.</p>
 
